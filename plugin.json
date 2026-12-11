@@ -1,0 +1,12 @@
+{
+  "name": "anti-pinned",
+  "displayName": "Anti-Pinned",
+  "version": "1.1.0",
+  "description": "Pin, drag-reorder, preview, reveal in folder, and attach frequent Markdown and workspace files across Antigravity conversations.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Open Anti-Pinned",
+    "Pin a Markdown file to Anti-Pinned",
+    "List my pinned documents in Anti-Pinned"
+  ]
+}

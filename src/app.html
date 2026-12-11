@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anti-Pinned</title>
+    <style>/*__INLINE_CSS__*/</style>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="app-header">
+        <div class="header-left">
+          <span class="brand-badge" aria-hidden="true">📌</span>
+          <div>
+            <h1 class="app-title">Anti-Pinned</h1>
+            <p id="mode-subtitle" class="app-subtitle">正在连接工作区…</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button id="btn-browse" class="btn btn-secondary btn-sm" type="button" title="扫描工作区 Markdown 文件">
+            📂 浏览 .md
+          </button>
+          <button id="btn-refresh" class="btn btn-ghost btn-sm" type="button" title="刷新列表与文件状态">
+            ↻
+          </button>
+        </div>
+      </header>
+
+      <section id="attached-tray" class="attached-tray hidden" aria-live="polite">
+        <div class="tray-header">
+          <span class="tray-title">📎 已附加到下一条消息 (<span id="attached-count">0</span>)</span>
+          <button id="btn-clear-attached" class="btn btn-link btn-xs" type="button">清空</button>
+        </div>
+        <div id="attached-chips" class="chip-list"></div>
+      </section>
+
+      <section id="drop-zone" class="pin-bar">
+        <form id="pin-form" class="pin-form">
+          <input
+            id="pin-path-input"
+            class="input"
+            type="text"
+            placeholder="输入、粘贴或拖入文件路径（如 D:\docs\notes.md）"
+            autocomplete="off"
+          />
+          <button id="btn-pin-submit" class="btn btn-primary btn-sm" type="submit">📌 固定</button>
+        </form>
+        <div id="toast" class="toast hidden" role="status"></div>
+      </section>
+
+      <section id="scanner-panel" class="scanner-panel hidden">
+        <div class="scanner-controls">
+          <input
+            id="scan-dir-input"
+            class="input input-sm"
+            type="text"
+            placeholder="扫描目录路径"
+          />
+          <input
+            id="scan-query-input"
+            class="input input-sm"
+            type="text"
+            placeholder="过滤文件名…"
+          />
+          <button id="btn-scan-run" class="btn btn-secondary btn-sm" type="button">扫描</button>
+        </div>
+        <div id="scan-results" class="scan-results"></div>
+      </section>
+
+      <main id="docs-list" class="docs-list"></main>
+    </div>
+
+    <script>/*__INLINE_JS__*/</script>
+  </body>
+</html>
